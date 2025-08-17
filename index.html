@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mini URL Shortener</title>
+  <style>
+    body { font-family: Arial; text-align: center; margin-top: 50px; }
+    input { width: 300px; padding: 8px; }
+    button { padding: 8px 12px; margin-left: 5px; }
+    #shortUrl { margin-top: 20px; font-weight: bold; color: blue; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>Mini URL Shortener</h1>
+  <input type="text" id="longUrl" placeholder="Enter Long URL">
+<input type="text" id="customCode" placeholder="Optional: Enter Custom Code">
+
+  <button onclick="generateShortUrl()">Generate Short URL</button>
+  <div id="shortUrl"></div>
+<button id="copyBtn" style="display:none;" onclick="copyShortUrl()">Copy Short URL</button>
+<div id="clickCount"></div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
